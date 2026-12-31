@@ -2,43 +2,36 @@
 
 # Work with Codex in a shared project
 
-Your team has one project, but different people need different things from it. A lead might want a list of decisions. A developer might want a test case. A writer might want the approved wording. They can each work in a separate session with the same project material.
+Your Codex session is your own conversation. The connected workspace gives Codex access to the project material available to you. You can work from the same files and decisions as the rest of your team while keeping your personal conversation private.
 
-AI assistance requires a separate Codex installation and your own supported subscription. This guide uses the desktop app.
+## Start a session
 
-## Ask about the project
+Install Codex separately on the desktop and sign in with a supported subscription. Open the project from CODX.ninja and confirm the workspace. Choose a task if the work belongs to one. Linking the task helps you find the session again.
 
-Start in the relevant thread. Name the document, meeting or task you mean. A narrow question makes it easier to tell whether Codex found the right material.
+## Choose what Codex should read
 
-| If you need… | Try asking… |
+| Source | What it gives Codex |
 | --- | --- |
-| A catch-up | “Since Monday, which launch tasks changed owner or status? Link each task.” |
-| A decision | “Which headline did we settle on in the homepage review? Quote the final wording and link the source.” |
-| A meeting agenda | “Draft an agenda from open questions in the brief. Put anything blocking the release first.” |
-| A design check | “Compare the new mock-up with the comments on the previous one. Which requests still need a response?” |
+| Project thread | Messages, replies and decisions shared with the team. |
+| Recorded meeting | Available transcript, time links and relevant moments on screen. |
+| Task | Instructions, working notes, owner, status and remaining checks. |
+| Shared file | The current material to read or revise. |
+| Connected codebase | Application files and code history, subject to separate access. |
 
-## Check the evidence
+Name the source, describe the result you need and specify whether you want a review, a draft or an edit. Identify anything that should stay unchanged.
 
-1. Open the linked file, task or conversation. Confirm the project and date.
-2. If the answer cites a meeting, replay the relevant moment when the recording is available. People often discuss several alternatives before agreeing on one.
-3. If two sources disagree, ask Codex to show both. Confirm which is current with the person responsible before changing the brief.
+## Verify the answer
 
-```text
-Separate confirmed decisions from suggestions.
-For every confirmed item, identify the source and who confirmed it.
-If you cannot find the source, mark the item as unresolved.
-```
+Open the source links and check the project, date and file version. Replay the relevant part of a recording when the answer depends on a meeting. If two sources disagree, check which came later and whether the change was agreed. Leave unresolved details open until you have confirmation.
 
-## Continue your own work
+## Resume your work
 
-Open the sparkle menu in the desktop project chat to find your linked sessions. Select the conversation associated with the task. Read the last result and check the working notes before starting another change.
+Open the sparkle menu in the desktop project chat. Choose the session linked to your task and read the latest working notes. Check for new team replies or file changes before continuing.
 
-![Codex sessions in the project chat with task links beside the session titles.](../assets/06-sessions.webp)
+![The project menu shows Codex sessions linked to their tasks.](../assets/06-sessions.webp)
 
-A session lets you continue the conversation you were having. A task lets a teammate pick up the work without needing your chat history.
+## Share a result
 
-## Share a useful result
+Update the shared file or task notes, then review the message and supporting links you want the team to see. Other people can continue in their own sessions using that shared material.
 
-Review the draft before sharing it. Keep the decision, the evidence and the next action. Remove private notes and unrelated material. If the result changes a document, point people to the current file rather than pasting an outdated copy.
-
-[Next — Ninja Bot](ninja-bot.md) · [Troubleshoot a missing session](troubleshooting.md#i-cannot-find-my-codex-session)
+[Next — Ninja Bot](ninja-bot.md) · [Session help](troubleshooting.md#i-cannot-find-my-codex-session)

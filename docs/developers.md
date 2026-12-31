@@ -1,46 +1,39 @@
 [CODX.ninja](../README.md) / [Documentation](README.md) / Developer guide
 
-# Connect the brief to the code
+# Connect a codebase and review changes
 
-CODX.ninja connects a project thread to its workspace and, where needed, a software repository. The workspace holds the project material. The codebase is where you implement and test the change. This guide describes working with your team’s repository.
+A project workspace holds team files, discussions and task records. A linked codebase holds application source files. They can have different repositories, permissions and branches.
 
-## Before making a change
+## Check the connection
 
-- Confirm you can open the project thread, its workspace and the specific GitHub or GitLab repository.
-- Use the desktop repository setup flow for that project. Check the account, repository, local checkout and assigned branch.
-- Open the linked task and confirm the expected behaviour. Check for existing local changes before editing.
+1. Open the project thread on the desktop. Confirm you can access its workspace and the required GitHub or GitLab repository.
+2. Open **Repository Setup**. Check the provider account, repository owner, local folder and assigned branch.
+3. Confirm that the local branch tracks the intended branch on the shared repository. Check for existing edits and commits before making changes.
+4. Open the linked task. Review the requirement, relevant files and how the team will check the result.
 
-If any of these details point to another project, pause and [check the connection](troubleshooting.md#the-repository-or-branch-looks-wrong).
+If the connection points to the wrong project or branch, [check the setup](troubleshooting.md#the-repository-or-branch-looks-wrong) before editing.
 
-## Start from the report
+## Make and test the change
 
-Suppose a teammate reports that a shared screen disappears when they scroll back through chat. Ask for the shortest recording that shows it. Include the platform, window size and expected result in the task.
+Work on the assigned branch. Review the differences between the original and edited files. Run the relevant tests and record what passed, what failed and what still needs a device or manual check. Keep unrelated work separate.
 
-```text
-Review the screen recording linked to this task.
-List the actions just before the shared screen disappears.
-Find the component handling that interaction and propose a regression test.
-Explain what needs a real device check before changing the code.
-```
+## Commit locally or push
 
-Check the proposed test against the report. Agree on the fix, then implement it on the intended branch. Try both the original failure and the normal call flow.
-
-## Review the change
-
-![The Dev panel shows commits and their linked tasks beside the team conversation.](../assets/07-code.webp)
-
-| Review item | What to verify |
+| Action | Result |
 | --- | --- |
-| Scope | Every changed file belongs to this task. Unrelated edits stay out. |
-| Behaviour | The original failure is covered and normal chat, scrolling and call controls still work. |
-| Tests | The result distinguishes checks that passed from checks nobody has run. |
-| Destination | The repository, branch and all commits to be pushed are the ones you intend. |
-| Approval | Everyone understands whether the action will commit locally or also push. |
+| Commit | Records the selected changes with a message in your local history. |
+| Push | Sends local commits to the chosen branch on the shared repository. |
+| Merge | Brings changes from one branch into another. |
+| Deploy | Releases a build to an environment where it can run. |
 
-A commit records a change. A push shares commits with the remote repository. Merging and deploying are separate decisions.
+With **Save Task Progress**, check the exact file list, commit message, repository, target branch and full set of commits to be sent. Choose **commit only** or **commit and push**. Check the revised proposal if the contents or destination change.
 
-## Give the reporter a way to check
+## Review the history
 
-Link the task and commit. Say what changed, where it can be tested and which cases remain open. If the change is still on a branch, say so. Ask the reporter to repeat the original steps in the correct build.
+![The Dev panel shows commits linked to the project’s tasks.](../assets/07-code.webp)
+
+Open **Dev** and select a commit. Follow the repository link to see the changed lines. Open the linked task to check the requirement, original discussion, test results and outstanding work.
+
+After a push, verify the remote branch and commit links. If people need a running build, give them its location and identify which revision it contains.
 
 [Next — Troubleshooting](troubleshooting.md) · [Using Codex](using-codex.md)

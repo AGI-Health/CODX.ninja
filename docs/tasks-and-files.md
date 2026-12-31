@@ -1,40 +1,31 @@
 [CODX.ninja](../README.md) / [Documentation](README.md) / Tasks and files
 
-# Hand over a task with its files
+# Share a file and work on it together
 
-A teammate should be able to start work from the task without asking you to repeat the meeting. Here’s what that looks like for a launch team.
+The thread holds the conversation about a file. The workspace stores the file itself. The task connects that file to the work people need to do.
 
-## Write the brief
+## Put the file in the right place
 
-| Field | Example |
-| --- | --- |
-| Task | Update the homepage headline |
-| Owner | Ari |
-| Outcome | The homepage uses the wording agreed in the design review. |
-| Source | The recorded homepage review and the message confirming the final sentence. |
-| Files | Current homepage copy and the approved mock-up. |
-| Review | Jade checks the wording and line breaks on a phone and a laptop. |
+1. Open the project thread and check the members.
+2. Open the project files. Check whether a current copy already exists.
+3. Add the file or open the existing one. Use a name the team will recognise.
+4. Let the workspace sync. Check that the saved file opens.
+5. Post the link in the thread. Say what needs attention and where people should reply.
 
-Ask the owner to confirm the scope. If the team hasn’t chosen an owner yet, leave the work unassigned until someone takes it on.
+![Project files and the open document beside the thread.](../assets/08-workspace.webp)
 
-## Keep one current file
+## Make changes
 
-Open the project files and find the document by its title. Update the current document when the wording changes. Link the file to the task and leave a short note about what changed and why. Keep supporting images with the same project.
+Open the latest version from the workspace. Edit it in the appropriate app and save the changes back to the same file. Let it sync before asking someone else to review it. Keep the discussion beside the shared link so the team can see why the file changed.
 
-![Shared project files, with the current guide open beside its conversation.](../assets/08-workspace.webp)
+When more than one person needs to edit a file, agree who is making the next change. Check for newer edits before saving over a shared copy. If versions disagree, preserve both sets of changes and resolve them before continuing.
 
-## Ask for a handover draft
+## Link a file to a task
 
-```text
-Draft a handover for the homepage task using the design review and brief.
-Include the agreed wording, the two files, the reviewer and the open checks.
-Call out anything you could not verify. Let me review the draft first.
-```
+Select the task and link the current file. Add the source of the decision, the expected result and the checks still needed. Confirm the owner and due date where agreed. The next person should be able to open the task and find the file without searching the conversation.
 
-Read the draft as if you had just joined the project. Can you open both files? Can you distinguish an agreed change from an idea? Can you tell who will review it?
+## Hand over the work
 
-## Make the status meaningful
+Update the working notes with the latest decision, what has been checked and the next action. Confirm the new owner can open the file and linked material. Use [Save Task Progress](progress-updates.md) when you want to share a reviewed update with the team.
 
-Use **In progress** while someone is doing the work. Move it to **For Review** when there is a result for someone to check. Include what was tested and what still needs attention. Mark it **Complete** after the outcome has been accepted.
-
-[Next — Developer guide](developers.md) · [Back to the documentation](README.md)
+[Next — Developer guide](developers.md) · [File access help](troubleshooting.md#i-can-see-the-thread-but-not-its-files)

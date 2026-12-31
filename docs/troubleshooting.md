@@ -14,7 +14,7 @@ Check the account used for the invitation. Confirm that you’re in the intended
 
 ## Codex cannot find the decision
 
-Give the thread name, meeting date and a phrase someone used. Open the source yourself. If it only exists in a private conversation, share the approved decision with the project before relying on it in a team task.
+Give the thread name, meeting date and a phrase someone used. Open the source yourself. If the decision only exists in a private conversation, confirm what can be shared with the team.
 
 ## A recording has no searchable transcript
 
@@ -28,8 +28,16 @@ Confirm that the desktop app and Codex are signed in to the expected accounts. O
 
 Check the project, provider account, repository owner and assigned branch in repository setup. Preserve existing work. If the details disagree, ask the project owner to confirm the repository connection before you edit or publish.
 
+## A background request is still waiting
+
+Open the original conversation and check the latest activity before sending the request again. Confirm that the selected computer is awake, signed in and connected to the correct workspace. For scheduled work, check the routine, next run and time zone.
+
+## The updated file still looks old
+
+Open the file from its workspace link. Check that the latest edits were saved to that file and have synced. Confirm that the selected computer is using the same workspace. Preserve any unsaved edits before resolving conflicting versions.
+
 ## Contact the team
 
-[Email CODX.ninja support](mailto:codx@codx.ninja?subject=CODX.ninja%20support) with the operating system, app version if available, steps to reproduce the problem and expected result. Share only the minimum example needed. Remove passwords, access tokens and private project information.
+[Email CODX.ninja support](mailto:codx@codx.ninja?subject=CODX.ninja%20support) with the operating system, app version if available, steps to reproduce the problem and expected result. Include only the details needed to reproduce the problem. Remove passwords, access tokens and private project information.
 
 [Privacy policy](https://codx.ninja/privacy-policy.html) · [Terms](https://codx.ninja/terms-of-service.html) · [Back to the product](../README.md)

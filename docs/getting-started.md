@@ -1,49 +1,36 @@
 [CODX.ninja](../README.md) / [Documentation](README.md) / Getting started
 
-# Set up your first project
+# Set up CODX.ninja
 
-Mac, Windows, iOS and Android apps are coming soon. The setup example below follows the desktop experience. This guide explains what you can prepare now and how to check your first project once you have access.
+The desktop and mobile apps are coming soon. These steps describe the desktop preview. Check [Downloads](../README.md#downloads) for availability or [contact the team about early access](mailto:codx@codx.ninja?subject=CODX.ninja%20early%20access).
 
 ## What you need
 
-| Item | Purpose |
+| Account or service | What it does |
 | --- | --- |
-| Internet connection and a CODX.ninja account | Sign in and take part in team conversations. Registration is free. |
-| GitHub **or** GitLab account | Create or join a shared workspace. Use the identity that has access to the project. |
-| Separate Codex installation and supported subscription | Use the AI features with your own account. |
-| A project file and a teammate | Try a handover from both sides. A short, non-sensitive brief is enough. |
+| CODX.ninja | Signs you into the collaboration app. Registration is free. You need an internet connection. |
+| GitHub or GitLab | Connects your account to the workspace that stores the team’s files and their history. You need one of these services to create or join a workspace. |
+| OpenAI Codex | Provides AI assistance. Install it separately and use your own supported subscription. |
 
-You can [check app availability](../README.md#downloads) or [enquire about early access](mailto:codx@codx.ninja?subject=CODX.ninja%20early%20access). There is no installer to run from this repository.
+You can use a shared workspace without connecting the source code of an application.
 
-## 1. Start with a real question
+## Join an existing project
 
-Choose one project. For example, a team launching a new website might need to agree on a headline. Write a short brief naming the audience, the choices and who will make the final decision.
+1. Sign in with the account that received the invitation.
+2. Accept the invitation and select the project thread.
+3. Follow the GitHub or GitLab connection prompts. Check the account and project name before granting access.
+4. Open the project’s files. Check that you can read the latest version of a shared document.
 
-## 2. Get into the right workspace
+If messages appear but files won’t open, [check your workspace access](troubleshooting.md#i-can-see-the-thread-but-not-its-files).
 
-Once the app is available, sign in to CODX.ninja. If a teammate has already set up the project, accept the invitation with the intended account and open its thread. Otherwise, create the project thread, connect the workspace and invite the people doing the work.
+## Create a project
 
-Follow the connection prompts for GitHub or GitLab. Check the account and repository name before approving access. If you can see the thread but cannot open a file, check [workspace access](troubleshooting.md#i-can-see-the-thread-but-not-its-files).
+Create a thread and name it so the team can recognise it. Connect the workspace using the intended GitHub or GitLab account. Invite the people who need access. Confirm the member list before adding project information.
 
-## 3. Share the brief
+Add a file to the workspace and let it sync. Share its link in the conversation. Team members with access can now open it, reply in the thread and link it to a task.
 
-Add the file to the project. Post a message with its name and ask a specific question, such as “Which headline makes the audience clearer?” Ask your teammate to open the file and reply in the same thread.
+## Connect Codex
 
-Can both of you see the same text? Confirm that before using it as the basis of a task or an AI request.
+Install Codex on the computer that will run it and sign in. Open the connected project from CODX.ninja. Check the project name before starting a session. With the right access, Codex can read shared tasks, messages, files and available meeting material.
 
-## 4. Try a question with Codex
-
-With Codex installed and signed in, open the linked project and ask for a small, verifiable result.
-
-```text
-Read the homepage brief. List the two headline options and the audience
-for each one. Quote the text you relied on. Leave the file unchanged.
-```
-
-Compare the answer with the original. Ask for clarification if the file or audience is wrong. [Using Codex](using-codex.md) covers what to do when the information is incomplete.
-
-## 5. Hand off one piece of work
-
-Agree on a headline, record the reason and create a task to update the page. Give it an owner, link the brief and describe what the reviewer should check. Ask your teammate to find the decision from the task alone.
-
-[Next — Take the product tour](product-tour.md) · [Get help](troubleshooting.md)
+[Next — Product tour](product-tour.md) · [Troubleshooting](troubleshooting.md)

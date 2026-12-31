@@ -1,41 +1,43 @@
 [CODX.ninja](../README.md) / [Documentation](README.md) / Product tour
 
-# A project inside CODX.ninja
+# Explore the Mac app
 
-Meet a fictional team preparing a website launch. Ari looks after the implementation, Jade makes the launch film and Mei writes the guide. Each person can work in their own way while sharing the decisions that affect everyone.
+The project stays open while you switch between the conversation, calls, tasks and AI assistance. Use these screens to find the controls you need.
 
-These examples use demonstration data from the Mac interface.
+## Choose a project and open Ask
 
-## Project threads
+Choose the thread on the left. Read and reply to the team in the centre. Open **Ask** on the right to work privately with Ninja. Check the project title before sharing a result.
 
-A project thread holds the conversation about a piece of work. A teammate can post a message, share a screen recording or add a document. Replies keep questions connected to the material they refer to.
+![The project list, team messages and Ask panel in the Mac app.](../assets/01-team.webp)
 
-![A project thread with the team’s work on the left and the Ask panel open on the right.](../assets/01-team.webp)
+## Join a meeting
 
-## Meetings and recordings
+Open the meeting in the conversation. Use the camera and microphone controls to manage your video and sound. Check with participants before recording.
 
-The team starts a call in the project thread. Jade can show the homepage, ask a question and see replies without moving the discussion somewhere else.
+![Video participants and the project conversation during a call.](../assets/02-meeting.webp)
 
-![A live call in the Website launch project alongside the transcript.](../assets/02-meeting.webp)
+## Keep a shared screen visible
 
-When Ari shares his screen, a teammate can scroll back to the brief and compare the design while the shared screen remains visible.
+During screen sharing, scroll through the thread to look up earlier messages and files. The shared view can float above the conversation while you read.
 
-![The floating screen share remains on screen as a teammate looks back through messages.](../assets/03-screen-share.webp)
+![A shared screen stays visible above the conversation.](../assets/03-screen-share.webp)
 
-If everyone agrees to record the meeting and a transcript is available, someone who missed the call can search for a phrase or speaker. Selecting the matching line takes them back to that part of the recording.
+## Search a recording
 
-![The Desktop First thumbnail in the Website launch conversation, with a transcript line selected beside it.](../assets/04-recording.webp)
+Open a saved meeting from its thumbnail in the thread. In **Video**, select **Transcript**, search for a phrase and select a matching line. Playback moves to the corresponding time.
 
-## Making a decision useful
+![A meeting thumbnail in the thread with the transcript and playback position alongside it.](../assets/04-recording.webp)
 
-The team agrees that the film should open on a meeting. Jade needs the brief, the artwork and a way to check the original decision. The task brings those together and gives her a place to record the result.
+## Open a task
 
-![A walkthrough task assigned to Jade with its working files and a link to the original source.](../assets/05-handoff.webp)
+Select **Task** and choose a task. The task brings its owner, status, notes and files together. Follow the source link to see the discussion that led to the work.
 
-## Sharing the result
+![The Task panel shows the task, its owner and supporting material.](../assets/05-handoff.webp)
 
-Mei can turn the final workflow into a short guide. She can share an illustrated explanation or narrated walkthrough in the same thread so a colleague can revisit it later.
+## Watch a shared video
 
-![A Talking Ninja walkthrough in the team conversation.](../assets/09-explainer.webp)
+Select a video in the conversation to play it. You can return to the same message and reply with feedback. [Ninja Animate](visual-guides.md) creates narrated videos that you can review before sharing.
 
-**Where next?** [Try a prompt](using-codex.md) · [Find a decision](meeting-reviews.md) · [Write a handover](tasks-and-files.md) · [Review a commit](developers.md)
+![A narrated video shared in the project thread.](../assets/09-explainer.webp)
+
+[Next — Meetings](meeting-reviews.md) · [All features](../README.md#inside-this-readme)

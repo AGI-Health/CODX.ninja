@@ -1,36 +1,33 @@
 [CODX.ninja](../README.md) / [Documentation](README.md) / Progress updates
 
-# Save Task Progress for the first time
+# Review and share task progress
 
-Start in the task you’ve been working on. Check the title, who’s responsible and the project where people should see the result. Then ask to prepare **Save Task Progress**.
+CODX.ninja can keep working notes current while you work. **Save Task Progress** is the step that prepares an update for other people to see.
 
-## A design update and a code update
+## Prepare the update
 
-| What to review | Mei’s design | Ari’s website change |
-| --- | --- | --- |
-| Outcome | Two layouts for the booking page. | The agreed button now opens the form on a laptop. |
-| Evidence | Both designs and the original brief. | Test result, preview link and proposed code changes. |
-| Infographic | Compare the two positions. | Show the new position, the laptop result and the open phone check. |
-| Message | “Which version makes booking easier to find?” | “Jade, please try this preview on your phone.” |
-| Code | No application files involved. | Review every changed file and all commits that would be shared. |
-| Status | For Review while the team chooses. | For Review while Jade tests. |
+Open the project and select the task. Check the title and owner. Ask Codex to prepare **Save Task Progress**. It brings the proposed message, finished infographic, related material, task status and any requested code actions together for approval.
 
-## Read the proposal from the recipient’s point of view
+## Check what will happen
 
-Pretend you missed the meeting. Look at the picture for a few seconds. Can you spot the result? Now read the message. Do you know what you need to do? Can you open the right design or test page?
+| Review item | What to verify |
+| --- | --- |
+| Message | It describes the work, what was checked and any open questions. |
+| Infographic | The picture matches the results. Unchecked work is clearly identified. |
+| Destination | The selected thread and task are correct. |
+| Supporting material | Links open the current files and recipients can access them. |
+| Task status | For Review means someone needs to check the result. Complete means it has been accepted. |
 
-Check the project, the task link, recipients and any attachments. Look for a tick beside a test nobody ran, a launch date that was only suggested or a screenshot containing personal information.
+Read the text and check the picture at the size people will see in the thread. Remove private information and any unrelated files. Ask for a revision if a link, result or instruction is wrong.
 
-## If code is included
+## When code is included
 
-Read the repository name and branch. Review the file list, proposed commit message and any earlier commits that would travel with the new one. Choose whether to commit locally or commit and push. Ask for a correction if the destination or contents are wrong.
+Check the repository, branch, changed files and proposed commit message. **Commit only** saves the selected change on your computer. **Commit and push** also sends the commits to the shared branch. Review the full list, including any earlier local commits that would be pushed.
 
-A commit saved only on a laptop won’t give a teammate a remote link to that change. Explain how they can see the result. If the team needs a test page, give them a working preview separately.
+You can prepare a progress update without a code action. Where a preview is needed, include a working link that recipients can access.
 
-## Approve the version you reviewed
+## Approve and verify
 
-Review the finished picture, exact message, task status and any code action together. If something changes, review the revised version. After approval, check the actual outcome. Can you see the update in the thread? Does it link to the right task? If code was pushed, is the expected commit on the intended branch?
+Approve the version you reviewed. If the contents or destination change, review the revised proposal. Open the project thread and confirm the message, attachments and links. Then check the task status and any requested code action. If an action is still pending, check its status before trying again.
 
-If a step is still waiting, check its status before sending another update. It may be the same job still going through.
-
-[How commits work](../README.md#commit-and-push) · [Make a visual update](visual-guides.md) · [Developer guide](developers.md)
+[Next — Pictures and video](visual-guides.md) · [Commit and push](../README.md#commit-and-push)

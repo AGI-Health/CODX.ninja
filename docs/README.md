@@ -13,13 +13,13 @@ CODX.ninja gives each project a place for team conversations, meetings, tasks an
 | See the desktop app, including meetings and screen sharing | [Product tour](product-tour.md) |
 | Check account requirements and start a project | [Getting started](getting-started.md) |
 | Replay a meeting and follow a decision into the work | [Meetings](meeting-reviews.md) |
-| Check for missed tasks and set up a weekly review | [Task Manager](task-management.md) |
-| Share a design or software change for review | [Save Task Progress](progress-updates.md) |
-| Turn a brief into a picture or video | [Pictures and video](visual-guides.md) |
-| Ask about a decision and check the evidence | [Using Codex](using-codex.md) |
-| Plan a job for Ninja and check the results | [Ninja Bot](ninja-bot.md) |
+| Match agreed work to tasks and schedule reviews | [Task Manager](task-management.md) |
+| Prepare a team update and check what it will share | [Save Task Progress](progress-updates.md) |
+| Prepare design briefs, infographics and narrated videos | [Pictures and video](visual-guides.md) |
+| Start a session, check source material and share results | [Using Codex](using-codex.md) |
+| Use voice, background tasks and schedules | [Ninja Bot](ninja-bot.md) |
 | Ask from a phone or verify which computer is doing the work | [Computers and cloud](computers.md) |
-| Give a teammate the brief and current files | [Tasks and files](tasks-and-files.md) |
+| Share a file, update it and link it to a task | [Tasks and files](tasks-and-files.md) |
 | Connect a codebase and review a change | [Developer guide](developers.md) |
 | Find a missing file or diagnose a setup problem | [Troubleshooting](troubleshooting.md) |
 

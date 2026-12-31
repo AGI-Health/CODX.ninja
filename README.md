@@ -35,12 +35,7 @@ When you open a project, the conversation is in the middle. The panel beside it 
 - **Task Manager** shows what needs doing, who owns each task and how far it has progressed.
 - **Ask** lets you check something with Ninja privately while the project stays on screen.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/project-threads-mobile.webp">
-    <img src="assets/project-threads.webp" alt="Messages, saved meetings, tasks and files belong to the same project. Ask Ninja to find the source of a decision.">
-  </picture>
-</p>
+<p align="center"><img src="assets/project-threads-portrait.webp" width="432" alt="Select the project to see its conversation. Reply to a message to keep the discussion connected. Select a transcript line to jump to that moment. Link a task to its files and the original decision. Check the source behind an answer in Ask."></p>
 
 **Availability** · The Mac, Windows, iOS and Android apps are coming soon. The screenshots show the Mac preview. Direct calls, meeting thumbnails, voice, background work and Cloud Computer are in testing. Access depends on your account, device and app version.
 
@@ -72,12 +67,7 @@ Create a thread for the project or open one you’ve joined. Invite the people w
 
 Open **Direct Messages**, choose a person and check the name at the top. You can send text, files, photos or short videos. Start a voice or video call from the same conversation when you want to speak live.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/direct-messages-mobile.webp">
-    <img src="assets/direct-messages.webp" alt="Choose the recipient, message or call privately, then write and send only the decision you want to share in the project.">
-  </picture>
-</p>
+<p align="center"><img src="assets/direct-messages-portrait.webp" width="432" alt="Open Direct Messages and check the recipient. Add text, a photo, a file or a short video. Choose voice or video from the same chat. Write down the decision the team needs. Check the thread and send the summary."></p>
 
 On supported desktop builds you can follow captions during a call. If a transcript and replay are available, select a line to hear that part again. **Direct call replays are temporary.**
 
@@ -127,12 +117,7 @@ Use **Task Manager** to compare agreed actions with existing work. You can updat
 
 **Task Manager turns agreed work into a list the team can follow.** Open **Task** beside the conversation to see the work for that project. Open a task to read its instructions, owner, status, working notes and linked files.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/manage-tasks-mobile.webp">
-    <img src="assets/manage-tasks.webp" alt="Ninja finds agreed work, compares it with existing tasks, suggests owners and dates, and links supporting files. You review the changes.">
-  </picture>
-</p>
+<p align="center"><img src="assets/manage-tasks-portrait.webp" width="432" alt="Ninja checks messages and meeting notes for agreed work. Update the same task or create one for new work. Choose an owner, priority and due date. Attach the files and the decision behind the task. Check the result before marking the task complete."></p>
 
 ### Create a task
 
@@ -189,12 +174,7 @@ Choose what you want Ninja to remember and whether it needs to do any work.
 - **Routine** runs an instruction on a schedule and returns the result.
 - **Bot task** keeps an ongoing job, its findings and the next step together. Link a routine to the task when Ninja needs to return to it regularly.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/bot-routines-mobile.webp">
-    <img src="assets/bot-routines.webp" alt="Give Ninja a job, set the time zone and frequency, check the next run and review the result.">
-  </picture>
-</p>
+<p align="center"><img src="assets/bot-routines-portrait.webp" width="432" alt="Tell Ninja what to check and where to look. Set the time zone and how often to run. Use one task to keep findings from repeated checks. Confirm the time and where the reply will appear. Read the result. Edit or pause the routine as needed."></p>
 
 ### Set up a routine
 
@@ -224,12 +204,7 @@ When a background job has been accepted, you can close **Ask** and keep working.
 
 A **brief** sets out what the team needs to make and how it will be checked. Select the relevant messages, decisions and reference files. Ask Ninja to turn them into instructions and flag any unanswered questions.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/design-briefs-mobile.webp">
-    <img src="assets/design-briefs.webp" alt="A design brief explains the goal, source material, required format and checks for approval.">
-  </picture>
-</p>
+<p align="center"><img src="assets/design-briefs-portrait.webp" width="432" alt="Say who the work is for and what it must achieve. Link the decisions, reference files and images. Specify the format, dimensions and required content. Write down what the reviewer needs to confirm. Update the same file in the shared workspace."></p>
 
 Review the wording, dimensions and required content. Save the brief in the workspace and link it to the task. Anyone with access can follow the link to see the latest instructions and the material behind them.
 
@@ -239,7 +214,7 @@ Review the wording, dimensions and required content. Save the brief in the works
 
 An **infographic** explains information visually. The CODX.ninja Infographic skill can turn a long discussion, a meeting review or a task history into one picture the team can read in the thread.
 
-<p align="center"><img src="assets/infographic-guide.webp" width="406" alt="Select the source, identify the audience, show the progress, check the details and share the approved picture."></p>
+<p align="center"><img src="assets/infographic-guide.webp" width="432" alt="Select the source, identify the audience, show the progress, check the details and share the approved picture."></p>
 
 ### Make an infographic
 
@@ -261,12 +236,7 @@ You can request a picture on its own or include one when you **Save Task Progres
 
 **Save Task Progress prepares a team update from the work on a task.** You can review the exact message, picture, links, proposed task status and any code changes together before anything is sent.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/progress-review-mobile.webp">
-    <img src="assets/progress-review.webp" alt="Review the update, project, task, files, optional code changes and proposed status before approving.">
-  </picture>
-</p>
+<p align="center"><img src="assets/progress-review-portrait.webp" width="432" alt="Check what changed and what still needs attention. Compare the infographic with the results. Check the thread, task and attached files. If code is included, check the files, branch and commits. For Review means the result is ready to check."></p>
 
 ### Prepare and share an update
 
@@ -289,12 +259,7 @@ Approve the update or ask for changes and check the revised version. After appro
 
 **Ninja Animate turns a brief into a narrated video.** The finished film can explain a decision, show a process or present a meeting review. People can watch it in the conversation when they’re ready.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/ninja-animate-mobile.webp">
-    <img src="assets/ninja-animate.webp" alt="A video starts with a brief, followed by a scene plan, narration, captions and a preview for approval.">
-  </picture>
-</p>
+<p align="center"><img src="assets/ninja-animate-portrait.webp" width="432" alt="Choose the audience, main point and length. Check the order of the pictures in the storyboard. Match each spoken line to the action on screen. Check the timing and read the captions with sound off. Request changes or share the finished video in the thread."></p>
 
 Choose the project material and tell Ninja the main point, audience and running time. Ninja prepares a script and a **storyboard**, a sequence of pictures showing what the viewer will see as each line is spoken.
 
@@ -353,12 +318,7 @@ Check the result before continuing. Where the work involves sending, submitting 
 
 **Your phone sends the request and shows the reply. The selected computer runs the work.** Choose the computer that has access to the file, application or account you need.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/computer-access-mobile.webp">
-    <img src="assets/computer-access.webp" alt="A phone can send a request to a connected desktop or an eligible Cloud Computer. Check which computer has the current file.">
-  </picture>
-</p>
+<p align="center"><img src="assets/computer-access-portrait.webp" width="432" alt="Open the project and choose a connected computer. Select the paired desktop for files saved only there. For app control, keep the Mac awake, signed in and unlocked. If enabled, it can work on its synced copy of shared files. Confirm which computer ran the job and which file it used."></p>
 
 | Where the work is | What to select |
 | --- | --- |
@@ -396,12 +356,7 @@ Open **Repository Setup** on the desktop. Select the linked project, check the r
 
 A **commit** records a set of changes on your computer. A **push** sends commits to a branch in the shared repository. You can decide how far to take the work.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/git-workflow-mobile.webp">
-    <img src="assets/git-workflow.webp" alt="Check the changed files and branch, commit locally, push the selected branch and review the linked change.">
-  </picture>
-</p>
+<p align="center"><img src="assets/git-workflow-portrait.webp" width="432" alt="Check the changed files and your current branch. Save selected edits with a message on your computer. Confirm the repository, branch and all outgoing commits. Send the commits to the shared repository. Open Dev to see the commit and its linked task."></p>
 
 1. **Review the edits.** Check the files that changed and the results of any tests. Keep unrelated edits out.
 2. **Commit locally.** Save the selected changes with a message describing what changed and why.
